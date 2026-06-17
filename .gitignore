@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.production
+.env.development
+.env.staging
+*.log
+.DS_Store
+build/
+client/dist
+client/node_modules
+server/dist
+server/node_modules
